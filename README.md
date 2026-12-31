@@ -23,7 +23,8 @@ An independent research project examining how death penalties and recovery syste
 
 **Published on LinkedIn · December 2026**
 
-[View my LinkedIn profile](https://www.linkedin.com/in/chunxin-zhang-b94823281/)
+- [Read the research announcement on LinkedIn](https://www.linkedin.com/in/chunxin-zhang-b94823281/)
+- [View the full research paper and publication archive on GitHub](https://github.com/WillZhangJ/A01-Death-Penalties-and-Failure-Recovery)
 
 ---
 
